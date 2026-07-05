@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hotel Booking</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script defer src="script.js"></script>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+🏨 HotelFinder
+
+</div>
+
+<div class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="Search hotel...">
+
+</div>
+
+<div>
+
+<select id="cityFilter">
+
+<option value="">All Cities</option>
+
+</select>
+
+<select id="sort">
+
+<option value="">Sort</option>
+
+<option value="low">Price Low → High</option>
+
+<option value="high">Price High → Low</option>
+
+<option value="rating">Rating</option>
+
+</select>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h1>Find Your Dream Hotel</h1>
+
+<p>Best Hotels at Lowest Price</p>
+
+</section>
+
+<div id="loader" class="loader"></div>
+
+<div id="error"></div>
+
+<section id="hotelContainer" class="hotel-container">
+
+</section>
+
+<footer>
+
+
+</footer>
+
+</body>
+</html>
